@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book an Event — Community Wellbeing Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+ 
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Community Wellbeing Hub - Home">
+        <div class="logo-icon">♥</div>
+        <div class="logo-text">
+          <span class="logo-top">Community</span>
+          <span class="logo-bottom">Wellbeing Hub</span>
+        </div>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="booking.html" class="active">Book Now</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="tel:03002470050" class="tel-link">📞 0300 247 0050</a>
+      </nav>
+      <!-- Theme Switcher -->
+      <div class="theme-switcher-wrapper">
+        <button class="theme-toggle-btn" aria-label="Switch theme" title="Switch theme">🎨</button>
+        <div class="theme-dropdown">
+          <button class="theme-option-btn active" data-theme="light">☀️ Light</button>
+          <button class="theme-option-btn" data-theme="warm">🔥 Warm</button>
+        </div>
+      </div>
+    </div>
+  </header>
+ 
+  <main id="main">
+    <section class="page-hero" aria-label="Booking page header">
+      <div class="container">
+        <h1>Book / Register for an Event</h1>
+        <p>Reserve your place at one of our free community workshops and wellbeing sessions.</p>
+      </div>
+    </section>
+ 
+    <section class="booking-page" aria-labelledby="booking-heading">
+      <div class="container">
+        <div class="booking-grid">
+ 
+          <!-- FORM -->
+          <div>
+            <div class="booking-form-wrap">
+              <h2 id="booking-heading">Registration Form</h2>
+ 
+              <div id="booking-success" class="form-success" role="alert" aria-live="polite">
+                <p style="font-size:2rem;margin-bottom:8px;">✅</p>
+                <h3 style="font-family:var(--font-head);color:var(--green-dark);margin-bottom:8px;">Booking Confirmed!</h3>
+                <p>Thank you for registering. We'll send a confirmation to your email address shortly.</p>
+                <p style="margin-top:10px;font-size:0.85rem;color:var(--text-mid);">If you have any questions, call us on <a href="tel:03002470050" style="color:var(--green-dark);font-weight:600;">0300 247 0050</a>.</p>
+              </div>
+ 
+              <form id="booking-form" novalidate aria-label="Event booking form">
+ 
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name">Full name <span class="required" aria-label="required">*</span></label>
+                    <input type="text" id="name" name="name" autocomplete="name" required placeholder="e.g. Jane Smith" />
+                  </div>
+                  <div class="form-group">
+                    <label for="dob">Date of birth</label>
+                    <input type="date" id="dob" name="dob" autocomplete="bday" />
+                  </div>
+                </div>
+ 
+                <div class="form-group">
+                  <label for="email">Email address <span class="required" aria-label="required">*</span></label>
+                  <input type="email" id="email" name="email" autocomplete="email" required placeholder="e.g. jane@example.com" />
+                </div>
+ 
+                <div class="form-group">
+                  <label for="phone">Phone number</label>
+                  <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="e.g. 07700 900000" />
+                </div>
+ 
+                <div class="form-group">
+                  <label for="event-select">Choose an event <span class="required" aria-label="required">*</span></label>
+                  <select id="event-select" name="event" required>
+                    <option value="">— Please select an event —</option>
+                    <optgroup label="April 2026">
+                      <option value="walk-apr8">8 Apr — Weekly Wellbeing Walk</option>
+                      <option value="parenting-apr10">10 Apr — Parenting Together Support Group</option>
+                      <option value="mindfulness-apr14">14 Apr — Mindfulness &amp; Meditation Morning</option>
+                      <option value="cv-apr16">16 Apr — CV Writing &amp; Job Search Workshop</option>
+                      <option value="cooking-apr17">17 Apr — Healthy Cooking on a Budget</option>
+                      <option value="digital-apr22">22 Apr — Digital Skills Drop-In</option>
+                      <option value="coffee-apr25">25 Apr — Community Coffee Morning</option>
+                    </optgroup>
+                    <optgroup label="May 2026">
+                      <option value="yoga-may6">6 May — Yoga for Beginners (6-week course)</option>
+                      <option value="nature-may13">13 May — Kids' Nature Day</option>
+                      <option value="benefits-may20">20 May — Benefits &amp; Money Advice Drop-In</option>
+                    </optgroup>
+                  </select>
+                </div>
+ 
+                <div class="form-group">
+                  <label for="attendees">Number of attendees</label>
+                  <select id="attendees" name="attendees">
+                    <option value="1">1 person (just me)</option>
+                    <option value="2">2 people</option>
+                    <option value="3">3 people</option>
+                    <option value="4">4+ people</option>
+                  </select>
+                </div>
+ 
+                <div class="form-group">
+                  <label for="requirements">Any access or dietary requirements?</label>
+                  <textarea id="requirements" name="requirements" placeholder="e.g. wheelchair access, dietary restrictions, hearing loop…"></textarea>
+                </div>
+ 
+                <div class="form-check">
+                  <input type="checkbox" id="consent" name="consent" required />
+                  <label for="consent">I give consent to store my details for this booking. I understand my data will be used only to confirm my registration and contact me about this event. <a href="#" style="color:var(--green-dark);">Privacy Policy</a>.</label>
+                </div>
+ 
+                <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Confirm My Booking →</button>
+ 
+                <p class="form-note">Fields marked <span class="required">*</span> are required. If you need assistance booking, call us on <a href="tel:03002470050" style="color:var(--green-dark);">0300 247 0050</a>.</p>
+              </form>
+            </div>
+          </div>
+ 
+          <!-- INFO PANEL -->
+          <div class="booking-info">
+            <h3>What to expect</h3>
+            <div class="info-card">
+              <p>🎉 <strong>All events are free</strong> (unless stated otherwise). Places are limited — book early to avoid disappointment.</p>
+            </div>
+            <div class="info-card">
+              <p>📧 You'll receive an email confirmation within 24 hours of booking. Check your spam folder if you don't hear from us.</p>
+            </div>
+            <div class="info-card">
+              <p>♿ All venues are accessible. Please tell us about any requirements in the form so we can ensure your comfort.</p>
+            </div>
+            <div class="info-card">
+              <p>❌ If you need to cancel, please let us know at least 24 hours in advance so we can offer your place to someone else.</p>
+            </div>
+ 
+            <h3>Can't book online?</h3>
+            <div class="info-card">
+              <p>📞 Call us on <a href="tel:03002470050" style="color:var(--green-dark);font-weight:600;">0300 247 0050</a><br>Monday to Friday, 9am – 5pm</p>
+            </div>
+            <div class="info-card">
+              <p>📩 Or <a href="contact.html" style="color:var(--green-dark);font-weight:600;">send us a message</a> and we'll get back to you.</p>
+            </div>
+ 
+            <h3>All upcoming events</h3>
+            <a href="events.html" class="btn btn-secondary" style="width:100%;justify-content:center;margin-top:4px;">View Events Calendar →</a>
+          </div>
+ 
+        </div>
+      </div>
+    </section>
+  </main>
+ 
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <div class="logo-icon small">♥</div>
+        <div class="logo-text">
+          <span class="logo-top">Community</span>
+          <span class="logo-bottom">Wellbeing Hub</span>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copy">© 2026 Community Wellbeing Hub &nbsp;|&nbsp; <a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Accessibility</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
